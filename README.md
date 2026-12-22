@@ -6,7 +6,7 @@ This is a static GitHub Pages website containing an index page and one HTML page
 
 - The bibliographic titles, DOI values, journal/volume/issue/page details, and publisher PDF URLs were checked against the linked publisher records and PDFs.
 - No residential address or other street-address information from the publisher PDFs has been copied into this site.
-- Paper 8975 has a source discrepancy: its article landing page says it was published on 2024-11-20, while the PDF cover labels the issue as VOL. 33, NO. 08, 2026 and prints DOI `10.48047/jocaaa.2026.33.08.634`. Its publication date is intentionally omitted from its Google Scholar metadata pending publisher clarification.
+- Paper 8975 is represented as published on 2024-11-20, following the publication date shown on its publisher article landing page. Its Google Scholar metadata uses 2024.
 - The site links to publisher-hosted PDFs rather than republishing PDF files. This avoids redistributing publisher files without checking rights.
 - Google Scholar metadata improves discoverability but does not guarantee indexing.
 
