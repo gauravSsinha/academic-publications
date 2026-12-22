@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://gauravSsinha.github.io/academic-publications/sitemap.xml
+
+Sitemap: https://gauravssinha.github.io/academic-publications/sitemap.xml
