@@ -1,0 +1,13 @@
+TY  - JOUR
+AU  - Gaurav Kumar Sinha
+TI  - DevOps-Driven Product Development: Integrating CI/CD Pipelines with Agile Engineering Practices
+JO  - Mathematics for Applications
+PY  - 2026
+VL  - 15
+IS  - 2
+SP  - 52
+EP  - 68
+DO  - 10.66838/ma.225
+UR  - https://mathsapplication.com/article-view/?id=225
+AB  - Agile methods changed how teams plan and build software, and continuous integration and continuous delivery pipelines changed how teams test and release it. In many organisations the two have been adopted separately, so that sprints end with work that is done on paper but waits weeks for release, and automated pipelines run without reflecting what the team is trying to achieve. This paper presents a framework for integrating CI/CD pipelines with agile engineering practices in product development. The framework has three layers. A practice layer maps agile routines such as backlog refinement, test-driven development, pair programming, and sprint reviews to explicit pipeline stages and quality gates. A pipeline layer organises build, test, security, release, and monitoring stages around short-lived branches, feature flags, and progressive delivery. A model-based artefact layer treats design and data artefacts, including cost and performance models and database schemas, as versioned products that move through the same pipeline, so that design questions and schema changes are evaluated and deployed automatically. The framework was applied in an 18-month study of 12 product teams in three organisations, using a before-and-after comparison supported by pipeline telemetry and a survey of 146 engineers. Deployment frequency rose from a median of 2.1 to 14.6 deployments per week per team, lead time for changes fell from 9.4 days to 1.8 days, the change failure rate fell from 21% to 9%, and the median time to restore service fell from 7.2 hours to 1.4 hours. Engineers reported higher satisfaction and lower release stress. The results indicate that agile and DevOps reinforce each other when practices and pipeline stages are deliberately aligned, and the paper offers guidance for adoption and for avoiding common pitfalls.
+ER  -

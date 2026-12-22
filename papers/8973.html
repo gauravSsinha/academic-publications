@@ -4,43 +4,69 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Efficient Test-Time Compute Scaling for Resource-Constrained Large Language Models | Gaurav Kumar Sinha</title>
-  <meta name="description" content="Efficient Test-Time Compute Scaling for Resource-Constrained Large Language Models by Gaurav Kumar Sinha. Publisher record and full-text PDF.">
+  <meta name="description" content="Spending more computation at inference time, by sampling several reasoning chains, voting, or searching with a verifier, is now a proven way to make language models more accurate without making them larger. The technique is least affordable where it ">
+  <link rel="canonical" href="https://gauravSsinha.github.io/academic-publications/papers/8973.html">
+  <meta name="author" content="Gaurav Kumar Sinha">
   <meta name="citation_title" content="Efficient Test-Time Compute Scaling for Resource-Constrained Large Language Models">
-    <meta name="citation_author" content="Gaurav Kumar Sinha">
-    <meta name="citation_journal_title" content="Journal of Computational Analysis and Applications (JoCAAA)">
-    <meta name="citation_volume" content="32">
-    <meta name="citation_issue" content="1">
-    <meta name="citation_firstpage" content="1589">
-    <meta name="citation_lastpage" content="1605">
-    <meta name="citation_doi" content="10.48047/jocaaa.2024.32.01.107">
-    <meta name="citation_pdf_url" content="https://eudoxuspress.com/index.php/pub/article/download/5918/4510/12003">
-    <meta name="citation_publication_date" content="2024-01-15">
-  <link rel="canonical" href="https://YOUR-GITHUB-USERNAME.github.io/YOUR-REPOSITORY/papers/8973.html">
+  <meta name="citation_author" content="Gaurav Kumar Sinha">
+  <meta name="citation_journal_title" content="Journal of Computational Analysis and Applications (JoCAAA)">
+  <meta name="citation_publication_date" content="2024-01-15">
+  <meta name="citation_volume" content="32">
+  <meta name="citation_issue" content="1">
+  <meta name="citation_firstpage" content="1589">
+  <meta name="citation_lastpage" content="1605">
+  <meta name="citation_doi" content="10.48047/jocaaa.2024.32.01.107">
+  <meta name="citation_pdf_url" content="https://eudoxuspress.com/index.php/pub/article/download/5918/4510/12003">
+  <meta name="citation_language" content="en">
+  <meta name="citation_abstract" content="Spending more computation at inference time, by sampling several reasoning chains, voting, or searching with a verifier, is now a proven way to make language models more accurate without making them larger. The technique is least affordable where it is most needed. Small models running on edge devices, vehicles, sensors and remote platforms operate under tight limits on memory, energy and latency, and a policy that multiplies the number of generated tokens by a factor of eight or sixteen quickly exhausts those limits. This paper presents Budget-Aware Adaptive Scaling (BAAS), a framework that decides, query by query and window by window, how much test-time computation to spend. BAAS estimates the difficulty of each query from a cheap first pass, routes it to one of four inference tiers that range from a direct answer to verifier-guided search, and stops sampling early when answers agree. A surrogate model that predicts the energy available from environmental conditions sets the compute budget for each time window, and we compare Kriging with polynomial-chaos Kriging for this purpose. The lightweight verifier used in the highest tier is trained across devices with federated learning and compressed model updates, and we characterize the trade-off between compression ratio, sparsity and accuracy. On a benchmark mix of mathematical, commonsense and code questions, BAAS reached 69.7% accuracy with 640 generated tokens per query, within about one point of the strongest fixed policy while using roughly one eighth of its tokens and energy. In a simulated three-day energy-harvesting deployment, it served every request with a single brownout event. The results show that adapting test-time effort to difficulty and to available energy makes inference scaling practical on constrained hardware.">
+  <meta name="citation_keywords" content="Test-Time Compute Scaling; Resource-Constrained Inference; Large Language Models; Adaptive Sampling; Verifier-Guided Search; Surrogate Modeling; Federated Learning; Edge Intelligence">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Efficient Test-Time Compute Scaling for Resource-Constrained Large Language Models">
+  <meta property="og:description" content="Spending more computation at inference time, by sampling several reasoning chains, voting, or searching with a verifier, is now a proven way to make language models more accurate without making them larger. The technique is least affordable where it ">
+  <meta property="og:url" content="https://gauravSsinha.github.io/academic-publications/papers/8973.html">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Efficient Test-Time Compute Scaling for Resource-Constrained Large Language Models", "name": "Efficient Test-Time Compute Scaling for Resource-Constrained Large Language Models", "author": {"@type": "Person", "name": "Gaurav Kumar Sinha"}, "datePublished": "2024-01-15", "inLanguage": "en", "isPartOf": {"@type": "Periodical", "name": "Journal of Computational Analysis and Applications (JoCAAA)"}, "volumeNumber": "32", "issueNumber": "1", "pagination": "1589–1605", "identifier": [{"@type": "PropertyValue", "propertyID": "DOI", "value": "10.48047/jocaaa.2024.32.01.107"}], "abstract": "Spending more computation at inference time, by sampling several reasoning chains, voting, or searching with a verifier, is now a proven way to make language models more accurate without making them larger. The technique is least affordable where it is most needed. Small models running on edge devices, vehicles, sensors and remote platforms operate under tight limits on memory, energy and latency, and a policy that multiplies the number of generated tokens by a factor of eight or sixteen quickly exhausts those limits. This paper presents Budget-Aware Adaptive Scaling (BAAS), a framework that decides, query by query and window by window, how much test-time computation to spend. BAAS estimates the difficulty of each query from a cheap first pass, routes it to one of four inference tiers that range from a direct answer to verifier-guided search, and stops sampling early when answers agree. A surrogate model that predicts the energy available from environmental conditions sets the compute budget for each time window, and we compare Kriging with polynomial-chaos Kriging for this purpose. The lightweight verifier used in the highest tier is trained across devices with federated learning and compressed model updates, and we characterize the trade-off between compression ratio, sparsity and accuracy. On a benchmark mix of mathematical, commonsense and code questions, BAAS reached 69.7% accuracy with 640 generated tokens per query, within about one point of the strongest fixed policy while using roughly one eighth of its tokens and energy. In a simulated three-day energy-harvesting deployment, it served every request with a single brownout event. The results show that adapting test-time effort to difficulty and to available energy makes inference scaling practical on constrained hardware.", "keywords": ["Test-Time Compute Scaling", "Resource-Constrained Inference", "Large Language Models", "Adaptive Sampling", "Verifier-Guided Search", "Surrogate Modeling", "Federated Learning", "Edge Intelligence"], "url": "https://gauravSsinha.github.io/academic-publications/papers/8973.html", "sameAs": "https://eudoxuspress.com/index.php/pub/article/view/5918", "encoding": [{"@type": "MediaObject", "contentUrl": "https://eudoxuspress.com/index.php/pub/article/download/5918/4510/12003", "encodingFormat": "application/pdf"}]}</script>
   <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
-  <header class="site-header"><a href="../index.html" class="brand">Gaurav Kumar Sinha</a><nav><a href="../index.html">Publications</a><a href="../README.html">Site setup</a></nav></header>
-  <main class="container">
-    <p class="eyebrow">Publication record · Paper ID 8973 · 2024</p>
+  <header class="site-header">
+    <a href="../index.html" class="brand">Gaurav Kumar Sinha</a>
+    <nav><a href="../index.html">Publications</a><a href="https://scholar.google.com/citations?user=1mDYGvYAAAAJ&amp;hl=en" rel="noopener">Google Scholar</a></nav>
+  </header>
+  <main class="container paper-page">
+    <p class="eyebrow">Research publication · Paper ID 8973 · 2024</p>
     <h1>Efficient Test-Time Compute Scaling for Resource-Constrained Large Language Models</h1>
     <p class="authors">Gaurav Kumar Sinha</p>
     <section class="paper-facts">
       <div><span>Journal</span><strong>Journal of Computational Analysis and Applications (JoCAAA)</strong></div>
-      <div><span>Year</span><strong>2024</strong></div>
+      <div><span>Publication year</span><strong>2024</strong></div>
       <div><span>Volume / Issue</span><strong>32 (1)</strong></div>
       <div><span>Pages</span><strong>1589–1605</strong></div>
+      <div><span>Publication date</span><strong>2024-01-15</strong></div>
       <div><span>DOI</span><strong><a href="https://doi.org/10.48047/jocaaa.2024.32.01.107">10.48047/jocaaa.2024.32.01.107</a></strong></div>
     </section>
-    <h2>Keywords</h2>
-    <p>Test-Time Compute Scaling; Resource-Constrained Inference; Large Language Models; Adaptive Sampling; Edge Intelligence</p>
-    <div class="actions">
+    <section class="abstract-section">
+      <h2>Abstract</h2>
+      <p>Spending more computation at inference time, by sampling several reasoning chains, voting, or searching with a verifier, is now a proven way to make language models more accurate without making them larger. The technique is least affordable where it is most needed. Small models running on edge devices, vehicles, sensors and remote platforms operate under tight limits on memory, energy and latency, and a policy that multiplies the number of generated tokens by a factor of eight or sixteen quickly exhausts those limits. This paper presents Budget-Aware Adaptive Scaling (BAAS), a framework that decides, query by query and window by window, how much test-time computation to spend. BAAS estimates the difficulty of each query from a cheap first pass, routes it to one of four inference tiers that range from a direct answer to verifier-guided search, and stops sampling early when answers agree. A surrogate model that predicts the energy available from environmental conditions sets the compute budget for each time window, and we compare Kriging with polynomial-chaos Kriging for this purpose. The lightweight verifier used in the highest tier is trained across devices with federated learning and compressed model updates, and we characterize the trade-off between compression ratio, sparsity and accuracy. On a benchmark mix of mathematical, commonsense and code questions, BAAS reached 69.7% accuracy with 640 generated tokens per query, within about one point of the strongest fixed policy while using roughly one eighth of its tokens and energy. In a simulated three-day energy-harvesting deployment, it served every request with a single brownout event. The results show that adapting test-time effort to difficulty and to available energy makes inference scaling practical on constrained hardware.</p>
+    </section>
+    <section>
+      <h2>Keywords</h2>
+      <ul class="keyword-list"><li>Test-Time Compute Scaling</li><li>Resource-Constrained Inference</li><li>Large Language Models</li><li>Adaptive Sampling</li><li>Verifier-Guided Search</li><li>Surrogate Modeling</li><li>Federated Learning</li><li>Edge Intelligence</li></ul>
+    </section>
+    <section>
+      <h2>How to cite</h2>
+      <p class="citation-text">Gaurav Kumar Sinha. (2024). Efficient Test-Time Compute Scaling for Resource-Constrained Large Language Models. *Journal of Computational Analysis and Applications (JoCAAA)*, 32(1), 1589–1605. https://doi.org/10.48047/jocaaa.2024.32.01.107</p>
+      <div class="actions">
+        <a class="button" href="../citations/8973.bib">Download BibTeX</a>
+        <a class="button secondary" href="../citations/8973.ris">Download RIS</a>
+      </div>
+    </section>
+    <section class="actions">
       <a class="button" href="https://eudoxuspress.com/index.php/pub/article/view/5918" rel="noopener">Publisher article page</a>
-      <a class="button secondary" href="https://eudoxuspress.com/index.php/pub/article/download/5918/4510/12003" rel="noopener">Full-text PDF</a>
-    </div>
-    <aside class="notice"><strong>Bibliographic note:</strong> Publisher article page and PDF agree on the 2024 publication year and DOI.</aside>
-    <p class="small">This page is an author-maintained discovery page. The publisher's page and PDF remain the authoritative publication records. Citation counts are not displayed or inferred.</p>
+      <a class="button secondary" href="https://eudoxuspress.com/index.php/pub/article/download/5918/4510/12003" rel="noopener">Publisher PDF</a>
+    </section>
+    <p class="small">Author-maintained bibliographic page. The publisher record and publisher-hosted PDF are the authoritative publication sources. This page does not host or redistribute the publisher's PDF.</p>
     <p><a href="../index.html">← Back to all publications</a></p>
   </main>
-  <footer>© Gaurav Kumar Sinha · Author-maintained publication directory</footer>
+  <footer>© Gaurav Kumar Sinha · Academic publications</footer>
 </body>
 </html>

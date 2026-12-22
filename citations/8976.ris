@@ -1,0 +1,13 @@
+TY  - JOUR
+AU  - Gaurav Kumar Sinha
+TI  - Privacy-Preserving Federated Learning with Adaptive Differential Privacy in Distributed Networks
+JO  - Street Art & Urban Creativity
+PY  - 2025
+VL  - 11
+IS  - 1
+SP  - 237
+EP  - 251
+DO  - 10.66838/sauc.6525
+UR  - https://visualcompublications.es/SAUC/article/view/6525
+AB  - Federated learning lets many devices or institutions train a shared model without moving their raw data to a central location, yet the model updates they send can still reveal sensitive information about the data on which they were computed. Differential privacy offers a rigorous defense by clipping each update and adding calibrated random noise, but most deployments use a single fixed noise level and a single fixed clipping bound for every client, every round and every layer of the model. This is wasteful. It adds more noise than needed when updates are small and late in training, it ignores the fact that clients differ in how sensitive their data are, and it makes accuracy fall sharply when strong privacy is required. This paper proposes an adaptive differential privacy framework for federated learning in distributed networks. The framework adjusts the clipping bound to the observed size of updates, schedules the noise level across rounds, assigns personalized privacy budgets to clients, and accounts for the cumulative privacy loss of each client. It combines these mechanisms with update compression and with a hierarchical client, edge and cloud architecture that adds protection at two levels and reduces traffic to the cloud. In simulation with 1,000 clients, the adaptive framework reached 86.7% accuracy on a clothing-image task at a privacy loss parameter of 8, against 80.9% for fixed-noise differential privacy, and the gain was largest under strong privacy and severe data heterogeneity. Membership inference attack success fell from an area under the curve of 0.71 without protection to 0.53, communication per round fell by a factor of 25 with compression, and cloud-bound traffic fell by a factor of 25 with the hierarchical design. The results suggest that adapting privacy mechanisms to the state of training and to the client gives a better balance between privacy and utility than a fixed setting.
+ER  -

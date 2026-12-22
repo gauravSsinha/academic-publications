@@ -4,43 +4,69 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Mitigating Hallucinations in Retrieval-Augmented Generation via Dynamic Confidence Thresholding | Gaurav Kumar Sinha</title>
-  <meta name="description" content="Mitigating Hallucinations in Retrieval-Augmented Generation via Dynamic Confidence Thresholding by Gaurav Kumar Sinha. Publisher record and full-text PDF.">
+  <meta name="description" content="Retrieval-augmented generation (RAG) grounds large language models in external documents, yet it does not eliminate hallucination. Retrieved passages may be irrelevant, incomplete or contradictory, and a generator can still produce claims that no pas">
+  <link rel="canonical" href="https://gauravSsinha.github.io/academic-publications/papers/8972.html">
+  <meta name="author" content="Gaurav Kumar Sinha">
   <meta name="citation_title" content="Mitigating Hallucinations in Retrieval-Augmented Generation via Dynamic Confidence Thresholding">
-    <meta name="citation_author" content="Gaurav Kumar Sinha">
-    <meta name="citation_journal_title" content="Journal of Computational Analysis and Applications (JoCAAA)">
-    <meta name="citation_volume" content="31">
-    <meta name="citation_issue" content="4">
-    <meta name="citation_firstpage" content="3294">
-    <meta name="citation_lastpage" content="3309">
-    <meta name="citation_doi" content="10.48047/jocaaa.2023.31.04.85">
-    <meta name="citation_pdf_url" content="https://eudoxuspress.com/index.php/pub/article/download/5916/4508/11999">
-    <meta name="citation_publication_date" content="2023-11-15">
-  <link rel="canonical" href="https://YOUR-GITHUB-USERNAME.github.io/YOUR-REPOSITORY/papers/8972.html">
+  <meta name="citation_author" content="Gaurav Kumar Sinha">
+  <meta name="citation_journal_title" content="Journal of Computational Analysis and Applications (JoCAAA)">
+  <meta name="citation_publication_date" content="2023-11-15">
+  <meta name="citation_volume" content="31">
+  <meta name="citation_issue" content="4">
+  <meta name="citation_firstpage" content="3294">
+  <meta name="citation_lastpage" content="3309">
+  <meta name="citation_doi" content="10.48047/jocaaa.2023.31.04.85">
+  <meta name="citation_pdf_url" content="https://eudoxuspress.com/index.php/pub/article/download/5916/4508/11999">
+  <meta name="citation_language" content="en">
+  <meta name="citation_abstract" content="Retrieval-augmented generation (RAG) grounds large language models in external documents, yet it does not eliminate hallucination. Retrieved passages may be irrelevant, incomplete or contradictory, and a generator can still produce claims that no passage supports. Most deployed systems respond with a single fixed confidence cutoff that decides when to answer and when to abstain. A fixed cutoff is a poor fit for real workloads, because the right level of caution depends on the quality of the retrieved evidence, the difficulty of the question and the cost of an error in the domain. This paper proposes Dynamic Confidence Thresholding (DCT), a framework that combines three confidence signals, namely retrieval quality, agreement among sampled answers and the verdict of a verifier, and compares them against a threshold that adapts to the context of each query. Depending on the outcome, the system answers, retrieves more evidence, escalates the answer to a tiered review process or abstains. Sampling is sequential and stops early when the answers agree, which keeps the cost of self-consistency low. We analyze how majority voting behaves for queries of high and low confidence and examine the behavior of a three-tier agent review pipeline across 310 evaluation prompts. In experiments over four domains, DCT reduced the hallucination rate of standard RAG from 18.4% to 6.1% while still answering 88.4% of queries, and adding the three-tier review lowered the rate to 4.2%. The results indicate that adapting the threshold to the situation gives a better balance between reliability and coverage than any single fixed setting.">
+  <meta name="citation_keywords" content="Retrieval-Augmented Generation; Hallucination Mitigation; Confidence Estimation; Dynamic Thresholding; Self-Consistency; Selective Abstention; Multi-Agent Verification; Large Language Models">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Mitigating Hallucinations in Retrieval-Augmented Generation via Dynamic Confidence Thresholding">
+  <meta property="og:description" content="Retrieval-augmented generation (RAG) grounds large language models in external documents, yet it does not eliminate hallucination. Retrieved passages may be irrelevant, incomplete or contradictory, and a generator can still produce claims that no pas">
+  <meta property="og:url" content="https://gauravSsinha.github.io/academic-publications/papers/8972.html">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Mitigating Hallucinations in Retrieval-Augmented Generation via Dynamic Confidence Thresholding", "name": "Mitigating Hallucinations in Retrieval-Augmented Generation via Dynamic Confidence Thresholding", "author": {"@type": "Person", "name": "Gaurav Kumar Sinha"}, "datePublished": "2023-11-15", "inLanguage": "en", "isPartOf": {"@type": "Periodical", "name": "Journal of Computational Analysis and Applications (JoCAAA)"}, "volumeNumber": "31", "issueNumber": "4", "pagination": "3294–3309", "identifier": [{"@type": "PropertyValue", "propertyID": "DOI", "value": "10.48047/jocaaa.2023.31.04.85"}], "abstract": "Retrieval-augmented generation (RAG) grounds large language models in external documents, yet it does not eliminate hallucination. Retrieved passages may be irrelevant, incomplete or contradictory, and a generator can still produce claims that no passage supports. Most deployed systems respond with a single fixed confidence cutoff that decides when to answer and when to abstain. A fixed cutoff is a poor fit for real workloads, because the right level of caution depends on the quality of the retrieved evidence, the difficulty of the question and the cost of an error in the domain. This paper proposes Dynamic Confidence Thresholding (DCT), a framework that combines three confidence signals, namely retrieval quality, agreement among sampled answers and the verdict of a verifier, and compares them against a threshold that adapts to the context of each query. Depending on the outcome, the system answers, retrieves more evidence, escalates the answer to a tiered review process or abstains. Sampling is sequential and stops early when the answers agree, which keeps the cost of self-consistency low. We analyze how majority voting behaves for queries of high and low confidence and examine the behavior of a three-tier agent review pipeline across 310 evaluation prompts. In experiments over four domains, DCT reduced the hallucination rate of standard RAG from 18.4% to 6.1% while still answering 88.4% of queries, and adding the three-tier review lowered the rate to 4.2%. The results indicate that adapting the threshold to the situation gives a better balance between reliability and coverage than any single fixed setting.", "keywords": ["Retrieval-Augmented Generation", "Hallucination Mitigation", "Confidence Estimation", "Dynamic Thresholding", "Self-Consistency", "Selective Abstention", "Multi-Agent Verification", "Large Language Models"], "url": "https://gauravSsinha.github.io/academic-publications/papers/8972.html", "sameAs": "https://eudoxuspress.com/index.php/pub/article/view/5916", "encoding": [{"@type": "MediaObject", "contentUrl": "https://eudoxuspress.com/index.php/pub/article/download/5916/4508/11999", "encodingFormat": "application/pdf"}]}</script>
   <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
-  <header class="site-header"><a href="../index.html" class="brand">Gaurav Kumar Sinha</a><nav><a href="../index.html">Publications</a><a href="../README.html">Site setup</a></nav></header>
-  <main class="container">
-    <p class="eyebrow">Publication record · Paper ID 8972 · 2023</p>
+  <header class="site-header">
+    <a href="../index.html" class="brand">Gaurav Kumar Sinha</a>
+    <nav><a href="../index.html">Publications</a><a href="https://scholar.google.com/citations?user=1mDYGvYAAAAJ&amp;hl=en" rel="noopener">Google Scholar</a></nav>
+  </header>
+  <main class="container paper-page">
+    <p class="eyebrow">Research publication · Paper ID 8972 · 2023</p>
     <h1>Mitigating Hallucinations in Retrieval-Augmented Generation via Dynamic Confidence Thresholding</h1>
     <p class="authors">Gaurav Kumar Sinha</p>
     <section class="paper-facts">
       <div><span>Journal</span><strong>Journal of Computational Analysis and Applications (JoCAAA)</strong></div>
-      <div><span>Year</span><strong>2023</strong></div>
+      <div><span>Publication year</span><strong>2023</strong></div>
       <div><span>Volume / Issue</span><strong>31 (4)</strong></div>
       <div><span>Pages</span><strong>3294–3309</strong></div>
+      <div><span>Publication date</span><strong>2023-11-15</strong></div>
       <div><span>DOI</span><strong><a href="https://doi.org/10.48047/jocaaa.2023.31.04.85">10.48047/jocaaa.2023.31.04.85</a></strong></div>
     </section>
-    <h2>Keywords</h2>
-    <p>Retrieval-Augmented Generation; Hallucination Mitigation; Confidence Estimation; Dynamic Thresholding; Large Language Models</p>
-    <div class="actions">
+    <section class="abstract-section">
+      <h2>Abstract</h2>
+      <p>Retrieval-augmented generation (RAG) grounds large language models in external documents, yet it does not eliminate hallucination. Retrieved passages may be irrelevant, incomplete or contradictory, and a generator can still produce claims that no passage supports. Most deployed systems respond with a single fixed confidence cutoff that decides when to answer and when to abstain. A fixed cutoff is a poor fit for real workloads, because the right level of caution depends on the quality of the retrieved evidence, the difficulty of the question and the cost of an error in the domain. This paper proposes Dynamic Confidence Thresholding (DCT), a framework that combines three confidence signals, namely retrieval quality, agreement among sampled answers and the verdict of a verifier, and compares them against a threshold that adapts to the context of each query. Depending on the outcome, the system answers, retrieves more evidence, escalates the answer to a tiered review process or abstains. Sampling is sequential and stops early when the answers agree, which keeps the cost of self-consistency low. We analyze how majority voting behaves for queries of high and low confidence and examine the behavior of a three-tier agent review pipeline across 310 evaluation prompts. In experiments over four domains, DCT reduced the hallucination rate of standard RAG from 18.4% to 6.1% while still answering 88.4% of queries, and adding the three-tier review lowered the rate to 4.2%. The results indicate that adapting the threshold to the situation gives a better balance between reliability and coverage than any single fixed setting.</p>
+    </section>
+    <section>
+      <h2>Keywords</h2>
+      <ul class="keyword-list"><li>Retrieval-Augmented Generation</li><li>Hallucination Mitigation</li><li>Confidence Estimation</li><li>Dynamic Thresholding</li><li>Self-Consistency</li><li>Selective Abstention</li><li>Multi-Agent Verification</li><li>Large Language Models</li></ul>
+    </section>
+    <section>
+      <h2>How to cite</h2>
+      <p class="citation-text">Gaurav Kumar Sinha. (2023). Mitigating Hallucinations in Retrieval-Augmented Generation via Dynamic Confidence Thresholding. *Journal of Computational Analysis and Applications (JoCAAA)*, 31(4), 3294–3309. https://doi.org/10.48047/jocaaa.2023.31.04.85</p>
+      <div class="actions">
+        <a class="button" href="../citations/8972.bib">Download BibTeX</a>
+        <a class="button secondary" href="../citations/8972.ris">Download RIS</a>
+      </div>
+    </section>
+    <section class="actions">
       <a class="button" href="https://eudoxuspress.com/index.php/pub/article/view/5916" rel="noopener">Publisher article page</a>
-      <a class="button secondary" href="https://eudoxuspress.com/index.php/pub/article/download/5916/4508/11999" rel="noopener">Full-text PDF</a>
-    </div>
-    <aside class="notice"><strong>Bibliographic note:</strong> Publisher article page and PDF agree on the 2023 publication year and DOI.</aside>
-    <p class="small">This page is an author-maintained discovery page. The publisher's page and PDF remain the authoritative publication records. Citation counts are not displayed or inferred.</p>
+      <a class="button secondary" href="https://eudoxuspress.com/index.php/pub/article/download/5916/4508/11999" rel="noopener">Publisher PDF</a>
+    </section>
+    <p class="small">Author-maintained bibliographic page. The publisher record and publisher-hosted PDF are the authoritative publication sources. This page does not host or redistribute the publisher's PDF.</p>
     <p><a href="../index.html">← Back to all publications</a></p>
   </main>
-  <footer>© Gaurav Kumar Sinha · Author-maintained publication directory</footer>
+  <footer>© Gaurav Kumar Sinha · Academic publications</footer>
 </body>
 </html>

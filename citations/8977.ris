@@ -1,0 +1,13 @@
+TY  - JOUR
+AU  - Gaurav Kumar Sinha
+TI  - Serverless Architecture Patterns for Scalable Machine Learning Inference Pipelines
+JO  - Street Art & Urban Creativity
+PY  - 2025
+VL  - 11
+IS  - 4
+SP  - 262
+EP  - 276
+DO  - 10.66838/sauc.6526
+UR  - https://visualcompublications.es/SAUC/article/view/6526
+AB  - Serving machine learning models in production is an exercise in handling uncertainty. Traffic arrives in bursts, models differ enormously in size and cost, and demand for a given model may be near zero for hours and then jump by an order of magnitude within seconds. Serverless computing, in which a cloud provider runs short-lived functions and managed services on demand and bills only for what is used, promises to match capacity to such demand automatically. Applying it to inference is not straightforward, however, because model loading causes cold starts, functions are stateless and limited in memory and duration, and accelerators are scarce. This paper presents a catalog of eight serverless architecture patterns for machine learning inference pipelines, together with guidance on when each should be used. The patterns cover gateway-fronted synchronous inference, pre-warmed pools, queue-buffered asynchronous inference, micro-batching, fan-out ensembles, lazy-loaded model caches, client-direct reads from managed services and pooled multi-adapter serving for large language models. We evaluate the patterns in simulation under steady, diurnal, bursty and flash-crowd traffic across four model classes. Under bursty traffic, a hybrid combining a warm pool, micro-batching and lazy loading kept the 95th-percentile latency at 178 ms, against 960 ms for on-demand functions, at 41% of the cost of an always-on cluster, and it sustained 3,400 requests per second. Serverless was cheaper than provisioned capacity below an average utilization of roughly 30%. For multi-tenant language model serving, a pooled adapter layer sustained about 145 requests per second with a thousand concurrent adapters, against about 30 for a baseline engine. The results provide a practical basis for selecting patterns according to traffic shape, model size and latency requirements.
+ER  -

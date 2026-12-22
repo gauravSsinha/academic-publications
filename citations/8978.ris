@@ -1,0 +1,13 @@
+TY  - JOUR
+AU  - Gaurav Kumar Sinha
+TI  - Real-Time Streaming Analytics Architectures for Industrial IoT Applications
+JO  - Street Art & Urban Creativity
+PY  - 2025
+VL  - 11
+IS  - 7s
+SP  - 79
+EP  - 93
+DO  - 10.66838/sauc.6527
+UR  - https://visualcompublications.es/SAUC/article/view/6527
+AB  - Modern factories, warehouses and process plants generate continuous streams of data from machines, tags, meters, cameras and people. The value of much of this data decays within seconds. A vibration anomaly that is detected after a minute may already have damaged a bearing, and a forklift that approaches a worker is a hazard only for as long as the two are close. Industrial Internet of Things applications therefore need streaming analytics architectures that ingest, process and act on data in real time, while coping with unreliable wireless links, heterogeneous protocols, strict safety requirements and very large data volumes. This paper examines such architectures. We describe a layered reference architecture that spans field devices, gateways, a streaming backbone, stateful stream processing, storage and serving, and we compare three architectural patterns: cloud-centric streaming, micro-batch processing and an edge-cloud hybrid. We discuss the time semantics, delivery guarantees, state management and backpressure mechanisms that determine correctness, and we relate the architecture to ten industrial application areas, including maintenance, quality control, localization and safety. In a simulated plant with 2,000 sensors producing about 250,000 events per second, the edge-cloud hybrid produced alerts with a median latency of 38 ms, against 420 ms for cloud-centric streaming and about 5.8 seconds for micro-batching, reduced uplink traffic by 92%, kept safety alerts running during a ten-minute network outage and sustained 900,000 raw events per second. Anomaly detection quality was within one point of the cloud-centric design. The study offers practical guidance for selecting and configuring streaming architectures for industrial settings.
+ER  -

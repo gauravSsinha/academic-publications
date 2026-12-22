@@ -1,0 +1,13 @@
+TY  - JOUR
+AU  - Gaurav Kumar Sinha
+TI  - Efficient Test-Time Compute Scaling for Resource-Constrained Large Language Models
+JO  - Journal of Computational Analysis and Applications (JoCAAA)
+PY  - 2024
+VL  - 32
+IS  - 1
+SP  - 1589
+EP  - 1605
+DO  - 10.48047/jocaaa.2024.32.01.107
+UR  - https://eudoxuspress.com/index.php/pub/article/view/5918
+AB  - Spending more computation at inference time, by sampling several reasoning chains, voting, or searching with a verifier, is now a proven way to make language models more accurate without making them larger. The technique is least affordable where it is most needed. Small models running on edge devices, vehicles, sensors and remote platforms operate under tight limits on memory, energy and latency, and a policy that multiplies the number of generated tokens by a factor of eight or sixteen quickly exhausts those limits. This paper presents Budget-Aware Adaptive Scaling (BAAS), a framework that decides, query by query and window by window, how much test-time computation to spend. BAAS estimates the difficulty of each query from a cheap first pass, routes it to one of four inference tiers that range from a direct answer to verifier-guided search, and stops sampling early when answers agree. A surrogate model that predicts the energy available from environmental conditions sets the compute budget for each time window, and we compare Kriging with polynomial-chaos Kriging for this purpose. The lightweight verifier used in the highest tier is trained across devices with federated learning and compressed model updates, and we characterize the trade-off between compression ratio, sparsity and accuracy. On a benchmark mix of mathematical, commonsense and code questions, BAAS reached 69.7% accuracy with 640 generated tokens per query, within about one point of the strongest fixed policy while using roughly one eighth of its tokens and energy. In a simulated three-day energy-harvesting deployment, it served every request with a single brownout event. The results show that adapting test-time effort to difficulty and to available energy makes inference scaling practical on constrained hardware.
+ER  -

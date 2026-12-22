@@ -1,0 +1,13 @@
+TY  - JOUR
+AU  - Gaurav Kumar Sinha
+TI  - The Impact of Artificial Intelligence on Predictive Quality Assurance in Modern Manufacturing
+JO  - Journal of Computational Analysis and Applications (JoCAAA)
+PY  - 2024
+VL  - 33
+IS  - 5
+SP  - 3895
+EP  - 3912
+DO  - 10.48047/jocaaa.2024.33.05.94
+UR  - https://eudoxuspress.com/index.php/pub/article/view/5919
+AB  - Quality assurance in manufacturing has traditionally been reactive. Products are inspected or tested after they are made, defects are counted, and process changes follow weeks later. Artificial intelligence (AI) offers a different model, in which sensor, vision and process data are used to predict defects before they occur and to intervene while a lot is still in process. This paper examines how AI changes predictive quality assurance in modern manufacturing and proposes a layered framework that links data acquisition, predictive modeling, decision support and governance. We review a cross-industry assessment of AI use-case impact covering aerospace, automotive original equipment manufacturers, automotive suppliers, industrial equipment and semiconductors, and we observe that quality-related use cases such as yield enhancement and predictive maintenance have high impact in specific sectors while automated quality testing is still rated medium or low everywhere. To organize the benefits, we adapt the replacement, reduction and refinement lens, which originates in the ethics of preclinical animal experimentation, to quality testing: AI models can replace destructive or offline tests, reduce the volume of physical sampling and refine interventions through earlier warning. The framework was evaluated in three plants, a semiconductor fab, an automotive components supplier and an industrial equipment assembler, over twelve months before and twelve months after deployment. A hybrid ensemble reached 89.7% defect recall with a false alarm rate of 4.2 per thousand units and an average warning lead time of 38 minutes, first-pass yield rose by between 1.6 and 3.3 percentage points, and defect escapes fell by 55% to 62%. The study also discusses model drift, explainability and validation as conditions for sustained value.
+ER  -

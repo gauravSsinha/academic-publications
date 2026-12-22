@@ -1,0 +1,13 @@
+TY  - JOUR
+AU  - Gaurav Kumar Sinha
+TI  - Hybrid Quantum-Classical Neural Networks for Combinatorial Optimization and Machine Learning
+JO  - Journal of Computational Analysis and Applications (JoCAAA)
+PY  - 2024
+VL  - 33
+IS  - 8
+SP  - 8087
+EP  - 8105
+DO  - 10.48047/jocaaa.2026.33.08.634
+UR  - https://eudoxuspress.com/index.php/pub/article/view/5921
+AB  - Quantum processors available today are small and noisy, and they are unlikely to outperform classical computers on their own for practical problems in the near term. A more realistic route is the hybrid approach, in which a parameterized quantum circuit performs a part of the computation and a classical neural network and optimizer handle the rest. This paper studies hybrid quantum-classical neural networks for two families of tasks: combinatorial optimization and machine learning. For optimization, we cast particle track reconstruction, a pattern recognition problem in detector physics, as a binary optimization problem over candidate track segments, and we solve it with a variational quantum circuit whose starting parameters are predicted by a graph-based neural network and whose output is refined by classical local search. For machine learning, we build a hybrid image classifier that places a small quantum filter in front of a convolutional network and a quantum neural network classifier behind it. We also describe a quantum-secured communication layer, based on continuous-variable key distribution, that protects data and parameters when training jobs are sent to remote quantum processors. In simulation, the neural-guided circuit reached a mean approximation ratio of 93.4% on random Max-Cut instances with about one quarter of the circuit evaluations of random initialization, and reached 97.0% track efficiency on simulated five-track events and 89.4% on twenty-track events. The hybrid classifier reached 99.0% accuracy against 98.3% for a parameter-matched classical network and showed larger gains when training data were scarce, but its advantage disappeared at gate error rates of about one percent. All quantum components were simulated classically. The results indicate where hybrid models are promising, and they identify noise, trainability and simulation cost as the main obstacles.
+ER  -

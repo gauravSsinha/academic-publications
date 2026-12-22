@@ -1,44 +1,36 @@
-<!doctype html><meta charset='utf-8'><title>Site setup</title><pre># Google Scholar-friendly author publications site
+<!doctype html><meta charset='utf-8'><title>Site README</title><pre># Academic publications website
 
-This is a static GitHub Pages website containing an index page and one HTML page per publication.
+Public GitHub Pages site for Gaurav Kumar Sinha.
 
-## Important metadata review completed
+## Included
+- Searchable homepage with all 10 publication records and abstract previews.
+- 10 individual publication pages with publisher-sourced abstracts, author, year/date, journal, volume/issue, pages, DOI, keywords and citation metadata.
+- Highwire-style `citation_*` metadata in each page head.
+- Schema.org `ScholarlyArticle` JSON-LD on each individual record.
+- BibTeX and RIS citation exports for each paper.
+- Sitemap and robots.txt configured for `https://gauravSsinha.github.io/academic-publications`.
+- Direct links to publisher article records and publisher-hosted PDFs. Publisher PDFs are not copied to this site.
 
-- The bibliographic titles, DOI values, journal/volume/issue/page details, and publisher PDF URLs were checked against the linked publisher records and PDFs.
-- No residential address or other street-address information from the publisher PDFs has been copied into this site.
-- Paper 8975 is represented as published on 2024-11-20, following the publication date shown on its publisher article landing page. Its Google Scholar metadata uses 2024.
-- The site links to publisher-hosted PDFs rather than republishing PDF files. This avoids redistributing publisher files without checking rights.
-- Google Scholar metadata improves discoverability but does not guarantee indexing.
+## Deploy/update on GitHub Pages
+1. Extract the ZIP.
+2. In the `academic-publications` repository, choose **Add file → Upload files**.
+3. Upload all contents of this folder, keeping `index.html`, `papers/`, `citations/`, and `assets/` at the repository root.
+4. Commit the changes to `main`.
+5. GitHub Pages should redeploy automatically.
 
-## Deploy to GitHub Pages
+## Search Console
+After deployment:
+1. Add the GitHub Pages URL as a URL-prefix property in Google Search Console.
+2. Complete the offered verification method.
+3. Submit `https://gauravSsinha.github.io/academic-publications/sitemap.xml`.
+4. Use URL Inspection for the homepage and each individual paper page; request indexing where offered.
+5. Check crawl/index coverage and resolve any reported errors.
 
-1. Create a public GitHub repository, for example `academic-publications`.
-2. Upload the **contents** of this folder (not the enclosing folder) to the repository root.
-3. In GitHub, open **Settings → Pages**.
-4. Under **Build and deployment**, select **Deploy from a branch**.
-5. Select branch `main` and folder `/ (root)`, then Save.
-6. Wait for GitHub Pages to publish. Your URL will usually be:
-   `https://YOUR-GITHUB-USERNAME.github.io/academic-publications/`
-7. Replace `YOUR-GITHUB-USERNAME.github.io/YOUR-REPOSITORY` in:
-   - `index.html` canonical URL
-   - every file under `papers/` canonical URL
-   - `robots.txt`
-   - `sitemap.xml`
-8. Commit and push the changes.
+Search Console is a discovery/diagnostic aid. It does not control Google Scholar inclusion. Google Scholar crawls and indexes independently.
 
-If you use a project repository named `academic-publications`, set the canonical base URL to:
-`https://YOUR-GITHUB-USERNAME.github.io/academic-publications/`
+## Bibliographic accuracy
+Paper 8975 is presented with the 2024 publication date shown on its publisher landing page (2024-11-20), as requested. Its DOI string is retained as printed in the linked publisher PDF. Confirm any DOI/date inconsistency with the publisher if you want the publisher&#x27;s metadata corrected.
 
-## Suggested post-deployment checks
-
-- Open each of the 10 paper pages and verify publisher and PDF links.
-- Confirm the pages are publicly accessible without login.
-- Check `https://YOUR-GITHUB-USERNAME.github.io/academic-publications/robots.txt`.
-- Check `https://YOUR-GITHUB-USERNAME.github.io/academic-publications/sitemap.xml`.
-- Search Google Scholar by exact title after several weeks. Indexing is automated and cannot be forced.
-- Keep the publisher record authoritative; correct any DOI or publication-date discrepancy with the publisher before changing metadata.
-
-## Editing
-
-Each article page is `papers/&lt;paper-id&gt;.html`. The `citation_*` tags are in the `&lt;head&gt;` section. Keep title, author, journal, year, DOI, page range, and PDF URL consistent with the authoritative publisher record.
+## Privacy
+The personal address printed in some publisher PDFs is not reproduced in this website&#x27;s HTML or structured metadata.
 </pre>

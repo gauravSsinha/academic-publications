@@ -1,0 +1,13 @@
+TY  - JOUR
+AU  - Gaurav Kumar Sinha
+TI  - Mitigating Hallucinations in Retrieval-Augmented Generation via Dynamic Confidence Thresholding
+JO  - Journal of Computational Analysis and Applications (JoCAAA)
+PY  - 2023
+VL  - 31
+IS  - 4
+SP  - 3294
+EP  - 3309
+DO  - 10.48047/jocaaa.2023.31.04.85
+UR  - https://eudoxuspress.com/index.php/pub/article/view/5916
+AB  - Retrieval-augmented generation (RAG) grounds large language models in external documents, yet it does not eliminate hallucination. Retrieved passages may be irrelevant, incomplete or contradictory, and a generator can still produce claims that no passage supports. Most deployed systems respond with a single fixed confidence cutoff that decides when to answer and when to abstain. A fixed cutoff is a poor fit for real workloads, because the right level of caution depends on the quality of the retrieved evidence, the difficulty of the question and the cost of an error in the domain. This paper proposes Dynamic Confidence Thresholding (DCT), a framework that combines three confidence signals, namely retrieval quality, agreement among sampled answers and the verdict of a verifier, and compares them against a threshold that adapts to the context of each query. Depending on the outcome, the system answers, retrieves more evidence, escalates the answer to a tiered review process or abstains. Sampling is sequential and stops early when the answers agree, which keeps the cost of self-consistency low. We analyze how majority voting behaves for queries of high and low confidence and examine the behavior of a three-tier agent review pipeline across 310 evaluation prompts. In experiments over four domains, DCT reduced the hallucination rate of standard RAG from 18.4% to 6.1% while still answering 88.4% of queries, and adding the three-tier review lowered the rate to 4.2%. The results indicate that adapting the threshold to the situation gives a better balance between reliability and coverage than any single fixed setting.
+ER  -
